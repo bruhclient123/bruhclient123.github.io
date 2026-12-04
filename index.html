@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elhadji Keita · Data Science & Visualization</title>
+  <meta name="description" content="Elhadji Keita: Computer Science student at CUNY Hunter College and CUNY Tech Prep Data Science Fellow. Data visualization, analytics and software projects.">
+  <meta property="og:title" content="Elhadji Keita · Data Science & Visualization">
+  <meta property="og:description" content="Projects in data visualization, statistics and software, plus 100 Days of Data.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230b0f17'/><rect x='7' y='17' width='4' height='8' rx='1' fill='%238b7cff'/><rect x='14' y='11' width='4' height='14' rx='1' fill='%2322d3ee'/><rect x='21' y='7' width='4' height='18' rx='1' fill='%23f472b6'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="#top" class="logo" aria-label="Home">
+      <span class="logo-bars"><i></i><i></i><i></i></span>
+      <span>Elhadji Keita</span>
+    </a>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#daily">100 Days</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow"><span class="dot"></span>Open to Summer 2027 internships</p>
+        <h1>I turn messy data into <span class="grad">clear, interactive stories.</span></h1>
+        <p class="lead">
+          I'm a Computer Science student at <strong>CUNY Hunter College</strong> (class of 2027) and a
+          <strong>CUNY Tech Prep Data Science Fellow</strong>. I build data visualizations, statistical models,
+          and software in Python, R and TypeScript.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View my work</a>
+          <a href="https://github.com/bruhclient123" class="btn btn-ghost" target="_blank" rel="noopener">
+            <svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+            GitHub
+          </a>
+        </div>
+        <dl class="stats">
+          <div><dt id="stat-days">—</dt><dd>days of data viz</dd></div>
+          <div><dt>5+</dt><dd>public projects</dd></div>
+          <div><dt>2027</dt><dd>B.A. Computer Science</dd></div>
+        </dl>
+      </div>
+
+      <a class="hero-card" id="hero-card" href="#daily">
+        <div class="hero-card-head">
+          <span class="pill pill-live"><span class="dot"></span>Latest chart</span>
+          <span class="mono muted" id="hero-day">100 Days of Data</span>
+        </div>
+        <div class="hero-card-img">
+          <img id="hero-img" alt="Latest chart from 100 Days of Data" loading="eager">
+        </div>
+        <p class="hero-card-title" id="hero-title">Loading today's chart…</p>
+      </a>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="section-head">
+        <p class="kicker mono">01 / Projects</p>
+        <h2>Selected work</h2>
+        <p class="muted">A mix of data analysis, visualization and software engineering, from coursework to a capstone.</p>
+      </div>
+
+      <div class="projects">
+        <article class="project featured">
+          <div class="project-art art-catphish">
+            <img src="assets/catphish.png" alt="CatPhish logo" loading="lazy">
+          </div>
+          <div class="project-body">
+            <p class="project-tag mono">Capstone · Hunter College CS</p>
+            <h3>CatPhish: AI Phishing Detector</h3>
+            <p>A Chrome extension that scans open Gmail and Outlook emails for phishing signals. A Node backend sends
+              each email's sender, body and links to Google Gemini, which returns a safe, suspicious or dangerous verdict with a score. The extension then highlights the
+              email and <em>each individual link</em> right in the inbox.</p>
+            <ul class="chips"><li>TypeScript</li><li>Chrome Extensions</li><li>Node.js</li><li>Gemini API</li><li>Render</li></ul>
+            <a class="link-arrow" href="https://github.com/bruhclient123/CAPSTONE" target="_blank" rel="noopener">View code</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-art art-bridge" aria-hidden="true">
+            <svg viewBox="0 0 320 160" preserveAspectRatio="none">
+              <defs><linearGradient id="g1" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity=".55"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient></defs>
+              <path d="M0 130 C 30 128, 40 120, 60 100 S 90 40, 110 45 S 140 110, 160 112 S 190 60, 210 50 S 240 30, 260 70 S 300 125, 320 120 L320 160 L0 160Z" fill="url(#g1)"/>
+              <path d="M0 130 C 30 128, 40 120, 60 100 S 90 40, 110 45 S 140 110, 160 112 S 190 60, 210 50 S 240 30, 260 70 S 300 125, 320 120" fill="none" stroke="#22d3ee" stroke-width="2.5"/>
+            </svg>
+            <span class="art-stat mono">adj. R² 0.59 → 0.85</span>
+          </div>
+          <div class="project-body">
+            <p class="project-tag mono">Statistics · Regression</p>
+            <h3>Brooklyn Bridge Pedestrian Model</h3>
+            <p>Predicted hourly foot traffic on the Brooklyn Bridge from 16,000+ NYC Open Data records using weather, temperature, events and time of day.
+              Adding transformations and higher-order terms raised adjusted R² from 0.59 to 0.85.</p>
+            <ul class="chips"><li>R</li><li>Linear regression</li><li>ggplot2</li><li>NYC Open Data</li></ul>
+            <a class="link-arrow" href="https://github.com/bruhclient123/STATS-PROJECT-DATA-SCIENCE" target="_blank" rel="noopener">View code &amp; report</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-art art-viz" aria-hidden="true">
+            <div class="mini-bars"><i style="--h:40%"></i><i style="--h:72%"></i><i style="--h:55%"></i><i style="--h:90%"></i><i style="--h:63%"></i><i style="--h:80%"></i><i style="--h:35%"></i></div>
+          </div>
+          <div class="project-body">
+            <p class="project-tag mono">Data Visualization · Python</p>
+            <h3>Altair Visualization Studies</h3>
+            <p>Six interactive charts across three datasets: hotel booking cancellations by market segment and deposit type, Pokémon type
+              trends across generations, and Netflix movie runtimes by country shown with density violin plots.</p>
+            <ul class="chips"><li>Python</li><li>pandas</li><li>Vega-Altair</li></ul>
+            <a class="link-arrow" href="https://github.com/bruhclient123/DATA_VISUALIZATION" target="_blank" rel="noopener">View code</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-art art-os" aria-hidden="true">
+            <pre class="mono">$ ./simos
+fork  pid=2  parent=1
+page  7 → frame 3
+disk  queue: [ read a.txt ]
+wait  pid=1  reaped zombie 2</pre>
+          </div>
+          <div class="project-body">
+            <p class="project-tag mono">Operating Systems · C++</p>
+            <h3>SimOS: Operating System Simulator</h3>
+            <p>A C++ simulation of core OS behavior: a process tree with fork, wait and zombie reaping, round-robin CPU scheduling driven by timer interrupts, page-to-frame
+              memory management, and per-disk I/O request queues.</p>
+            <ul class="chips"><li>C++</li><li>STL</li><li>Data structures</li></ul>
+            <a class="link-arrow" href="https://github.com/bruhclient123/CSCI-340-PROJECT" target="_blank" rel="noopener">View code</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-art art-daily" aria-hidden="true">
+            <div class="day-dots"></div>
+          </div>
+          <div class="project-body">
+            <p class="project-tag mono">Ongoing · Python + Altair</p>
+            <h3>100 Days of Data</h3>
+            <p>A new interactive visualization every day for 100 days. Each one uses a new dataset and a new technique, like linked brushing,
+              faceting and density transforms, all in one consistent dark theme.</p>
+            <ul class="chips"><li>Python</li><li>Vega-Altair</li><li>pandas</li><li>Automation</li></ul>
+            <a class="link-arrow" href="#daily">See the charts</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 100 DAYS -->
+    <section id="daily" class="section">
+      <div class="section-head row">
+        <div>
+          <p class="kicker mono">02 / Daily practice</p>
+          <h2>100 Days of Data</h2>
+          <p class="muted">A new interactive Altair visualization every day, each with a new dataset and a new technique. Click any chart to explore it.</p>
+        </div>
+        <a class="btn btn-ghost" href="https://github.com/bruhclient123/100-days-of-data" target="_blank" rel="noopener">See the repo</a>
+      </div>
+
+      <div class="progress" aria-label="Progress toward 100 days">
+        <div class="progress-bar"><span id="progress-fill"></span></div>
+        <span class="mono muted" id="progress-label">0 / 100</span>
+      </div>
+
+      <div class="daily-grid" id="daily-grid">
+        <div class="daily-empty muted">Loading charts…</div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="section-head">
+        <p class="kicker mono">03 / Toolkit</p>
+        <h2>Skills</h2>
+      </div>
+      <div class="skills">
+        <div class="skill-group">
+          <h3>Data &amp; Analytics</h3>
+          <ul class="chips"><li>Python</li><li>pandas</li><li>SQL</li><li>R</li><li>Statistics &amp; regression</li><li>Jupyter</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Visualization</h3>
+          <ul class="chips"><li>Vega-Altair</li><li>ggplot2</li><li>Interactive dashboards</li><li>Data storytelling</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Software</h3>
+          <ul class="chips"><li>TypeScript</li><li>JavaScript</li><li>C++</li><li>Node.js</li><li>Git &amp; GitHub</li><li>REST APIs</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Programs</h3>
+          <ul class="chips"><li>CUNY Tech Prep · Data Science Fellow</li><li>QCC Data Analytics Certificate</li><li>Hunter College B.A. CS '27</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <p class="kicker mono">04 / Contact</p>
+      <h2>Let's work together.</h2>
+      <p class="muted">I'm looking for data science, data analytics and software engineering internships for summer 2027.</p>
+      <div class="hero-actions center">
+        <a href="https://github.com/bruhclient123" class="btn btn-primary" target="_blank" rel="noopener">GitHub</a>
+        <a href="#projects" class="btn btn-ghost">Back to projects</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono muted">
+    <span>© <span id="year"></span> Elhadji Keita</span>
+    <span>Built with HTML, CSS &amp; Vega-Altair · Hosted on GitHub Pages</span>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
