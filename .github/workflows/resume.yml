@@ -1,0 +1,30 @@
+name: Build resume
+
+# Rebuilds resume.pdf whenever resume/main.tex changes, so
+# https://bruhclient123.github.io/resume.pdf is always the latest version.
+on:
+  push:
+    paths: ["resume/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile LaTeX
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: main.tex
+          working_directory: resume
+      - name: Publish resume.pdf
+        run: |
+          cp resume/main.pdf resume.pdf
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add resume.pdf
+          git diff --cached --quiet || git commit -m "Rebuild resume.pdf"
+          git push

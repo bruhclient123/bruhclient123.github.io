@@ -1,0 +1,185 @@
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[margin=0.65in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
+
+% Section formatting
+\titleformat{\section}
+{\normalsize\bfseries\scshape}
+{}{0pt}{}[\titlerule]
+
+\titlespacing*{\section}{0pt}{10pt}{5pt}
+
+% Bullet point formatting
+\setlist[itemize]{
+leftmargin=0.22in,
+topsep=3pt,
+itemsep=2pt,
+parsep=0pt,
+partopsep=0pt
+}
+
+% Experience heading
+\newcommand{\resumeEntry}[4]{
+\textbf{#1}\hfill #2\\
+\textit{\small #3}\hfill\textit{\small #4}
+\par\vspace{2pt}
+}
+
+% Project heading
+\newcommand{\projectEntry}[2]{
+\textbf{#1}\hfill #2
+\par\vspace{2pt}
+}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+{\Large\bfseries Elhadji Keita}\\[3pt]
+\small
+929-404-2745 $|$
+\href{mailto:elhadjikeita214@gmail.com}
+{elhadjikeita214@gmail.com} $|$
+\href{https://bruhclient123.github.io}
+{bruhclient123.github.io}\\[1pt]
+\href{https://www.linkedin.com/in/elhadji-keita-3010b6281}
+{linkedin.com/in/elhadji-keita-3010b6281} $|$
+\href{https://github.com/bruhclient123}
+{github.com/bruhclient123}
+\end{center}
+
+%----------EDUCATION----------
+\section{Education}
+
+\resumeEntry
+{CUNY Hunter College}
+{New York, NY}
+{Bachelor of Arts in Computer Science}
+{Aug. 2023 -- May 2027}
+
+{\small
+\textbf{Relevant Coursework:}
+Data Science, Data Structures, Database Management,
+Software Analysis and Design, Operating Systems,
+Discrete Structures, Applied Statistics
+}
+
+%----------TECHNICAL SKILLS----------
+\section{Technical Skills}
+
+{\small
+\textbf{Languages:}
+C++, Python, JavaScript, HTML, CSS,
+TypeScript, R, MySQL\\
+\textbf{Libraries:}
+Pandas, NumPy, Matplotlib, Mantine UI\\
+\textbf{Tools:}
+Git, GitHub, Microsoft Word, Google Sheets
+}
+
+%----------EXPERIENCE----------
+\section{Experience}
+
+\resumeEntry
+{CUNY Tech Prep}
+{New York, NY}
+{Data Science Fellow}
+{July. 2026 -- May 2027}
+
+\begin{itemize}
+\item Applied Python and statistical methods to
+explore datasets, identify patterns, and
+interpret findings.
+
+\item Created data visualizations to communicate
+insights and relationships within datasets.
+\end{itemize}
+
+\resumeEntry
+{CodePath Web Development}
+{New York, NY}
+{Web Development Program Participant}
+{Sep. 2023 -- Nov. 2023}
+
+\begin{itemize}
+\item Developed interactive climate change
+awareness webpages using HTML, CSS,
+and JavaScript.
+
+\item Applied front-end development techniques
+to organize environmental content and
+design layouts.
+\end{itemize}
+
+\resumeEntry
+{Google Code Next}
+{New York, NY}
+{Program Participant}
+{Sep. 2022 -- Dec. 2022}
+
+\begin{itemize}
+\item Built a webpage using HTML for structure,
+CSS for styling, and JavaScript for
+interactivity.
+\end{itemize}
+
+%----------PROJECTS----------
+\section{Projects}
+
+\projectEntry
+{CUNY Tech Prep Hackathon -- PhishGuard
+$|$ \emph{AI, Browser Extension}}
+{Aug. 2026}
+
+\begin{itemize}
+\item Collaborated with a team to build
+PhishGuard, a browser extension that flags
+potentially fraudulent emails.
+
+\item Developed AI-powered email assessment
+functionality that provides a 0--100
+phishing-risk score.
+\end{itemize}
+
+\projectEntry
+{Brooklyn Bridge Pedestrian Traffic Analysis
+$|$ \emph{R}}
+{Nov. -- Dec. 2025}
+
+\begin{itemize}
+\item Worked with a team to analyze 16,100
+hourly pedestrian records from NYC Open
+Data using R.
+
+\item Cleaned data and engineered time-based
+features to study traffic patterns,
+weather, and events.
+\end{itemize}
+
+\projectEntry
+{Kissena Synergy Web Development
+$|$ \emph{TypeScript, CSS}}
+{Jan. 2025}
+
+\begin{itemize}
+\item Collaborated with a team to develop
+a responsive website interface for
+Kissena Park in NYC.
+
+\item Designed and implemented a responsive
+footer using TypeScript and CSS to
+improve navigation.
+\end{itemize}
+
+\end{document}
